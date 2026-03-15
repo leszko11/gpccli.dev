@@ -1,0 +1,31 @@
+site_name: gpc
+site_description: Google Play Console CLI documentation
+site_url: https://leszko11.github.io/gpccli.dev/
+repo_url: https://github.com/leszko11/google-play-console-cli
+repo_name: leszko11/google-play-console-cli
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: cyan
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Install: install.md
+  - Quickstart: quickstart.md
+  - Command Reference: command-reference.md
+  - Comparison: comparison.md
